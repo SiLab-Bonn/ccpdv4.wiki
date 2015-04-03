@@ -2,4 +2,4 @@ Welcome to the CCPDv4 wiki!
 
 Please click "here (Step-by-Step Installation Guide)":https://github.com/SiLab-Bonn/pyBAR/wiki/Step-by-step-installation-guide for a detailed instructions on installing Basil and pyBAR.
 
-*None*: At the moment, pyCPIX CCPDv4 depends on Basil "development branch":https://github.com/SiLab-Bonn/basil/tree/development and pyBAR "development branch":https://github.com/SiLab-Bonn/pyBAR/tree/development.
+*Note*: At the moment, pyCPIX CCPDv4 depends on Basil "development branch":https://github.com/SiLab-Bonn/basil/tree/development and pyBAR "development branch":https://github.com/SiLab-Bonn/pyBAR/tree/development.
